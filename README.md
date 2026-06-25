@@ -1,3 +1,7 @@
+> [!WARNING]
+> **This repository is archived and no longer maintained.**
+> It has been flagged as an unused/unmaintained library (no new commits for over a year) in ZIG.
+
 # The Twitter Ruby Gem
 
 [![Gem Version](https://badge.fury.io/rb/twitter.svg)][gem]
